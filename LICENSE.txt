@@ -1,0 +1,23 @@
+# Vine Copulas | Demo and materials licence
+
+18 December 2026
+
+© 2026 Xinbin Xu. All rights reserved except as granted below.
+
+## Scope
+
+These terms cover only the original parts of the Harrison’s Z method demo, workbooks and diagrams that Xinbin Xu has the right to license and expressly makes available under these terms. They do not cover the separate MIT-licensed Vine Matrix Completion project. Third-party and separately licensed material remains subject to its own terms.
+
+## Permitted use
+
+You may use the demo in your browser for learning, research and evaluation, including internal evaluation at work. You may make the technical copies needed to run it. You may download materials offered for download, enter your own inputs and run the supplied calculations for the same purposes. You may share links to the original materials.
+
+## Other uses
+
+Please obtain prior written permission to extract or reuse the implementation, modify or redistribute the code or materials, republish diagrams, sell copies, integrate the software into another product or use it in production. These restrictions do not limit rights available under applicable law or separate licences. No ownership of your input data is claimed.
+
+## Limitations
+
+The examples are illustrative. The software and materials are supplied as available without warranties to the extent permitted by law. Independently validate results before relying on them.
+
+For permission, contact xinbinxu@outlook.com.
